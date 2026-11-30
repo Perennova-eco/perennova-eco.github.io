@@ -1,0 +1,711 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "source": "Mes Quêtes v0.22 : starter.* (create_family) puis templates.js (Bien démarrer)",
+ "boards": [
+  {
+   "id": "matin",
+   "lang": "fr",
+   "kind": "matin",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=matin",
+   "short": "https://perennova.eu/mq/matin",
+   "pdf": "/assets/imprimables/mes-quetes-fr-matin.pdf",
+   "pin": "/assets/imprimables/mes-quetes-fr-matin-pinterest.png",
+   "quests": [
+    {
+     "key": "starter.teeth",
+     "title": "Me brosser les dents",
+     "emoji": "🦷",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "starter.bed",
+     "title": "Faire mon lit",
+     "emoji": "🛏️",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.1",
+     "title": "Me lever au premier réveil",
+     "emoji": "⏰",
+     "moment": "matin",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.1",
+     "title": "M'habiller tout seul",
+     "emoji": "👕",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.2",
+     "title": "Débarrasser mon petit-déjeuner",
+     "emoji": "🥣",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.3",
+     "title": "Mettre mes chaussures sans aide",
+     "emoji": "👟",
+     "moment": "matin",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soir",
+   "lang": "fr",
+   "kind": "soir",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=soir",
+   "short": "https://perennova.eu/mq/soir",
+   "pdf": "/assets/imprimables/mes-quetes-fr-soir.pdf",
+   "pin": "/assets/imprimables/mes-quetes-fr-soir-pinterest.png",
+   "quests": [
+    {
+     "key": "starter.bag",
+     "title": "Préparer mon cartable",
+     "emoji": "🎒",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "key": "starter.room",
+     "title": "Ranger ma chambre",
+     "emoji": "🧹",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "starter.teeth",
+     "title": "Me brosser les dents",
+     "emoji": "🦷",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.4",
+     "title": "Prendre ma douche",
+     "emoji": "🚿",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.7",
+     "title": "Lire 15 minutes",
+     "emoji": "📚",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.8",
+     "title": "Préparer mes habits pour demain",
+     "emoji": "👕",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "semaine",
+   "lang": "fr",
+   "kind": "semaine",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=semaine",
+   "short": "https://perennova.eu/mq/semaine",
+   "pdf": "/assets/imprimables/mes-quetes-fr-semaine.pdf",
+   "pin": "/assets/imprimables/mes-quetes-fr-semaine-pinterest.png",
+   "quests": [
+    {
+     "key": "tpl.9-11.3",
+     "title": "Faire mes devoirs",
+     "emoji": "📝",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.4",
+     "title": "Mettre mon linge sale au panier",
+     "emoji": "🧺",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.6",
+     "title": "Mettre la table",
+     "emoji": "🍽️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.5",
+     "title": "Débarrasser la table",
+     "emoji": "🍽️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.6",
+     "title": "Ranger mon linge propre",
+     "emoji": "🧺",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.5",
+     "title": "Sortir les poubelles",
+     "emoji": "🗑️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.7",
+     "title": "Aider à préparer le dîner",
+     "emoji": "🥕",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.8",
+     "title": "Bouger 30 minutes",
+     "emoji": "🏃",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "morning",
+   "lang": "en",
+   "kind": "matin",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=morning",
+   "short": "https://perennova.eu/mq/morning",
+   "pdf": "/assets/imprimables/mes-quetes-en-morning.pdf",
+   "pin": "/assets/imprimables/mes-quetes-en-morning-pinterest.png",
+   "quests": [
+    {
+     "key": "starter.teeth",
+     "title": "Brush my teeth",
+     "emoji": "🦷",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "starter.bed",
+     "title": "Make my bed",
+     "emoji": "🛏️",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.1",
+     "title": "Get up at the first alarm",
+     "emoji": "⏰",
+     "moment": "matin",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.1",
+     "title": "Get dressed by myself",
+     "emoji": "👕",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.2",
+     "title": "Clear my breakfast things",
+     "emoji": "🥣",
+     "moment": "matin",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.3",
+     "title": "Put on my shoes without help",
+     "emoji": "👟",
+     "moment": "matin",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "lang": "en",
+   "kind": "soir",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=evening",
+   "short": "https://perennova.eu/mq/evening",
+   "pdf": "/assets/imprimables/mes-quetes-en-evening.pdf",
+   "pin": "/assets/imprimables/mes-quetes-en-evening-pinterest.png",
+   "quests": [
+    {
+     "key": "starter.bag",
+     "title": "Pack my school bag",
+     "emoji": "🎒",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "key": "starter.room",
+     "title": "Tidy my room",
+     "emoji": "🧹",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "starter.teeth",
+     "title": "Brush my teeth",
+     "emoji": "🦷",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.4",
+     "title": "Take my shower",
+     "emoji": "🚿",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.7",
+     "title": "Read for 15 minutes",
+     "emoji": "📚",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.8",
+     "title": "Lay out my clothes for tomorrow",
+     "emoji": "👕",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "week",
+   "lang": "en",
+   "kind": "semaine",
+   "ref": "mq-imprimable",
+   "url": "https://mes-quetes-famille.netlify.app/?ref=mq-imprimable&t=week",
+   "short": "https://perennova.eu/mq/week",
+   "pdf": "/assets/imprimables/mes-quetes-en-week.pdf",
+   "pin": "/assets/imprimables/mes-quetes-en-week-pinterest.png",
+   "quests": [
+    {
+     "key": "tpl.9-11.3",
+     "title": "Do my homework",
+     "emoji": "📝",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.4",
+     "title": "Put my dirty clothes in the hamper",
+     "emoji": "🧺",
+     "moment": "soir",
+     "mandatory": true,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.6-8.6",
+     "title": "Set the table",
+     "emoji": "🍽️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.5",
+     "title": "Clear the table",
+     "emoji": "🍽️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.9-11.6",
+     "title": "Put away my clean clothes",
+     "emoji": "🧺",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.5",
+     "title": "Take out the trash",
+     "emoji": "🗑️",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.7",
+     "title": "Help make dinner",
+     "emoji": "🥕",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "key": "tpl.12-14.8",
+     "title": "Get moving for 30 minutes",
+     "emoji": "🏃",
+     "moment": "soir",
+     "mandatory": false,
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  }
+ ]
+}
