@@ -1,6 +1,6 @@
 table,cle,libelle,avis,avec_mention,avis_avant_echeance,avec_mention_avant_echeance
 periode,avant,1er juin au 16 août 2026,18302,7433,,
-periode,apres,24 août au 25 octobre 2026,14718,8215,,
+periode,apres,24 août au 29 novembre 2026,22157,12625,,
 semaine,2026-06-01,semaine du 01/06,1853,741,,
 semaine,2026-06-08,semaine du 08/06,1849,738,,
 semaine,2026-06-15,semaine du 15/06,1882,770,,
@@ -22,152 +22,190 @@ semaine,2026-09-28,semaine du 28/09,1760,1027,,
 semaine,2026-10-05,semaine du 05/10,1835,1070,,
 semaine,2026-10-12,semaine du 12/10,2027,1169,,
 semaine,2026-10-19,semaine du 19/10,1797,1039,,
-metier,"Cloison, faux plafond","Cloison, faux plafond",112,79,138,76
-metier,Déchets non ménagers (prestations),Déchets non ménagers (prestations),176,122,154,89
-metier,Equipements spécialisés,Équipements spécialisés,238,161,294,166
-metier,Véhicules,Véhicules,107,72,139,76
-metier,Electricité (travaux),Électricité (travaux),587,381,682,340
-metier,Revêtements de sols,Revêtements de sols,149,96,175,81
-metier,Gardiennage,Gardiennage,115,74,124,54
-metier,"Publicité, Communication","Publicité, Communication",139,88,151,48
-metier,Impression,Impression,179,113,173,90
-metier,Prestations de services,Prestations de services,1912,1206,2291,1035
-metier,Plomberie (travaux),Plomberie (travaux),316,199,373,168
-metier,Mobilier,Mobilier,126,79,145,85
-metier,Maintenance,Maintenance,702,440,757,402
-metier,Peinture (travaux),Peinture (travaux),304,190,358,169
-metier,Espaces verts,Espaces verts,425,265,488,237
-metier,Matériel électrique,Matériel électrique,105,65,110,62
-metier,Formation,Formation,228,140,284,115
-metier,Climatisation,Climatisation,160,98,177,95
-metier,Ascenseur,Ascenseur,125,75,118,53
-metier,Menuiserie,Menuiserie,409,244,474,231
-metier,Terrassement,Terrassement,190,112,275,100
-metier,Démolition,Démolition,157,92,235,103
-metier,Location (matériels),Location (matériels),123,72,146,69
-metier,Voirie,Voirie,322,186,442,179
-metier,Eclairage public,Éclairage public,134,77,141,65
-metier,Logiciel,Logiciel,143,82,212,83
-metier,Chauffage (travaux),Chauffage (travaux),242,138,290,141
-metier,Etanchéité,Étanchéité,134,76,149,77
-metier,Transport,Transport,351,199,424,186
-metier,Etude,Étude,656,367,797,265
-metier,Gros oeuvre,Gros œuvre,319,178,425,176
-metier,Nettoyage de locaux,Nettoyage de locaux,325,181,397,192
-metier,Ventilation,Ventilation,169,94,178,91
-metier,Informatique (prestations de services),Informatique (prestations de services),245,135,297,126
-metier,Amiante (désamiantage),Amiante (désamiantage),143,78,165,73
-metier,Sécurité incendie,Sécurité incendie,137,74,171,79
-metier,Bâtiment,Bâtiment,459,244,694,263
-metier,"Carburant, hydrocarbure","Carburant, hydrocarbure",157,83,134,51
-metier,Maîtrise d'oeuvre,Maîtrise d’œuvre,513,271,743,237
-metier,Charpente,Charpente,148,78,212,78
-metier,Tous corps d'état,Tous corps d’état,169,89,229,96
-metier,"Repas, traiteur","Repas, traiteur",184,96,165,70
-metier,Véhicules (acquisition),Véhicules (acquisition),129,67,221,81
-metier,Couverture,Couverture,188,96,212,87
-metier,Contrôle technique,Contrôle technique,147,75,162,60
-metier,Canalisations,Canalisations,102,52,112,39
-metier,Assainissement,Assainissement,315,159,446,142
-metier,Ingénierie,Ingénierie,226,114,330,94
-metier,Ordures ménagères (prestations),Ordures ménagères (prestations),120,57,109,49
-metier,"Chauffage (exploitation, entretien)","Chauffage (exploitation, entretien)",153,72,215,80
-metier,Maçonnerie,Maçonnerie,118,55,184,84
-metier,Assistance à maîtrise d'ouvrage,Assistance à maîtrise d’ouvrage,277,123,396,122
-metier,Alimentation en eau potable,Alimentation en eau potable,214,95,267,63
-metier,Denrées alimentaires,Denrées alimentaires,256,109,246,111
-metier,Restauration collective,Restauration collective,164,64,197,81
-metier,"Electricité, gaz (fourniture)","Electricité, gaz (fourniture)",111,43,96,34
-metier,Assurance,Assurance,893,288,939,135
-departement,01,Ain,205,121,204,85
-departement,02,Aisne,212,124,210,96
-departement,03,Allier,121,82,128,60
-departement,04,Alpes-de-Haute-Provence,139,94,177,86
-departement,05,Hautes-Alpes,105,55,183,63
-departement,06,Alpes-Maritimes,348,248,493,280
-departement,07,Ardèche,101,71,97,47
-departement,08,Ardennes,127,76,171,87
-departement,10,Aube,148,102,188,112
-departement,11,Aude,122,79,163,76
-departement,12,Aveyron,109,72,136,62
-departement,13,Bouches-du-Rhône,639,347,832,305
-departement,14,Calvados,221,112,283,127
-departement,16,Charente,115,58,151,71
-departement,17,Charente-Maritime,216,137,291,132
-departement,18,Cher,106,79,137,65
-departement,20A,Corse-du-Sud,112,74,169,101
-departement,21,Côte-d’Or,212,119,250,107
-departement,22,Côtes-d’Armor,165,95,192,65
-departement,24,Dordogne,117,66,140,69
-departement,25,Doubs,201,128,279,120
-departement,26,Drôme,172,97,176,80
-departement,27,Eure,218,105,300,107
-departement,28,Eure-et-Loir,127,76,159,50
-departement,29,Finistère,296,159,304,116
-departement,30,Gard,253,149,375,152
-departement,31,Haute-Garonne,390,254,503,265
-departement,33,Gironde,460,262,616,292
-departement,34,Hérault,377,251,486,282
-departement,35,Ille-et-Vilaine,349,189,416,174
-departement,37,Indre-et-Loire,166,98,165,71
-departement,38,Isère,368,238,453,224
-departement,39,Jura,116,64,147,47
-departement,40,Landes,164,65,223,99
-departement,42,Loire,242,140,254,136
-departement,44,Loire-Atlantique,397,186,480,168
-departement,45,Loiret,237,146,293,113
-departement,47,Lot-et-Garonne,118,64,130,69
-departement,49,Maine-et-Loire,246,125,247,99
-departement,50,Manche,235,150,288,132
-departement,51,Marne,232,166,267,148
-departement,52,Haute-Marne,127,91,174,115
-departement,53,Mayenne,150,91,128,51
-departement,54,Meurthe-et-Moselle,293,187,376,196
-departement,55,Meuse,150,88,176,89
-departement,56,Morbihan,236,133,250,98
-departement,57,Moselle,321,224,432,217
-departement,58,Nièvre,101,50,144,39
-departement,59,Nord,724,348,853,343
-departement,60,Oise,266,157,300,122
-departement,61,Orne,145,75,158,63
-departement,62,Pas-de-Calais,454,258,565,230
-departement,63,Puy-de-Dôme,189,124,188,97
-departement,64,Pyrénées-Atlantiques,159,83,181,65
-departement,66,Pyrénées-Orientales,154,95,206,86
-departement,67,Bas-Rhin,368,219,442,198
-departement,68,Haut-Rhin,250,143,330,132
-departement,69,Rhône,640,435,675,364
-departement,70,Haute-Saône,108,75,155,60
-departement,71,Saône-et-Loire,164,75,235,82
-departement,72,Sarthe,179,97,192,66
-departement,73,Savoie,199,135,259,118
-departement,74,Haute-Savoie,291,180,343,140
-departement,75,Paris,1327,799,1793,822
-departement,76,Seine-Maritime,448,275,511,237
-departement,77,Seine-et-Marne,561,339,700,331
-departement,78,Yvelines,569,338,762,345
-departement,80,Somme,257,131,315,111
-departement,81,Tarn,107,51,127,53
-departement,83,Var,391,236,525,239
-departement,84,Vaucluse,218,112,313,125
-departement,85,Vendée,188,97,239,96
-departement,86,Vienne,141,97,147,81
-departement,87,Haute-Vienne,149,75,187,89
-departement,88,Vosges,198,121,193,104
-departement,90,Territoire de Belfort,118,85,143,48
-departement,91,Essonne,526,335,679,328
-departement,92,Hauts-de-Seine,685,431,945,461
-departement,93,Seine-Saint-Denis,629,367,770,351
-departement,94,Val-de-Marne,596,351,746,350
-departement,95,Val-d’Oise,452,277,603,264
-departement,971,Guadeloupe,216,103,237,73
-departement,972,Martinique,181,104,219,99
-departement,973,Guyane,145,77,212,66
-departement,974,La Réunion,224,137,330,116
-departement,976,Mayotte,184,107,183,60
-type_de_marche,SERVICES,Services,8199,4481,9761,3651
-type_de_marche,TRAVAUX,Travaux,3379,1951,4680,1972
-type_de_marche,FOURNITURES,Fournitures,3139,1783,3858,1810
-type_d_avis,JOUE,Avis européens (formulaire du JOUE),8396,4678,10468,4456
-type_d_avis,FNS,Avis nationaux (formulaire national standard),5167,2999,6475,2554
-type_d_avis,MAPA,Procédures adaptées (MAPA),1091,504,1270,391
+semaine,2026-10-26,semaine du 26/10,1543,907,,
+semaine,2026-11-02,semaine du 02/11,1624,981,,
+semaine,2026-11-09,semaine du 09/11,1312,752,,
+semaine,2026-11-16,semaine du 16/11,1482,856,,
+semaine,2026-11-23,semaine du 23/11,1478,914,,
+metier,Télésurveillance,Télésurveillance,101,75,91,41
+metier,Pièces détachées,Pièces détachées,138,100,101,57
+metier,Matériel médical,Matériel médical,109,78,108,56
+metier,Véhicules,Véhicules,156,111,139,76
+metier,Evénementiel,Evénementiel,118,82,93,35
+metier,Déchets non ménagers (prestations),Déchets non ménagers (prestations),239,166,154,89
+metier,"Cloison, faux plafond","Cloison, faux plafond",188,129,138,76
+metier,Equipements spécialisés,Équipements spécialisés,345,235,294,166
+metier,Plâtrerie,Plâtrerie,104,69,84,44
+metier,Serrurerie,Serrurerie,146,96,142,66
+metier,Prestations de services,Prestations de services,2891,1876,2291,1035
+metier,Electricité (travaux),Électricité (travaux),927,599,682,340
+metier,"Publicité, Communication","Publicité, Communication",205,132,151,48
+metier,Signalisation,Signalisation,146,94,120,60
+metier,Plomberie (travaux),Plomberie (travaux),491,315,373,168
+metier,Laboratoire (matériel),Laboratoire (matériel),100,64,104,47
+metier,Revêtements de sols,Revêtements de sols,247,158,175,81
+metier,Climatisation,Climatisation,254,162,177,95
+metier,"Conteneur, poubelles","Conteneur, poubelles",110,70,76,38
+metier,Habillement,Habillement,121,77,110,59
+metier,Maintenance,Maintenance,1048,663,757,402
+metier,Mobilier,Mobilier,185,116,145,85
+metier,Sanitaire,Sanitaire,109,68,76,36
+metier,Matériel électrique,Matériel électrique,146,91,110,62
+metier,Gardiennage,Gardiennage,173,107,124,54
+metier,Espaces verts,Espaces verts,653,402,488,237
+metier,Démolition,Démolition,254,156,235,103
+metier,Terrassement,Terrassement,311,191,275,100
+metier,Location (matériels),Location (matériels),176,108,146,69
+metier,Peinture (travaux),Peinture (travaux),486,297,358,169
+metier,Nettoyage urbain,Nettoyage urbain,115,70,67,39
+metier,Impression,Impression,272,165,173,90
+metier,Voirie,Voirie,513,310,442,179
+metier,Menuiserie,Menuiserie,649,392,474,231
+metier,Sécurité incendie,Sécurité incendie,224,134,171,79
+metier,Ascenseur,Ascenseur,193,115,118,53
+metier,Informatique (prestations de services),Informatique (prestations de services),386,230,297,126
+metier,Etanchéité,Étanchéité,187,111,149,77
+metier,Formation,Formation,334,198,284,115
+metier,Audit,Audit,108,64,94,36
+metier,Transport,Transport,490,290,424,186
+metier,Produits d'entretien,Produits d'entretien,131,77,104,70
+metier,Etude,Étude,999,584,797,265
+metier,Ventilation,Ventilation,255,149,178,91
+metier,Chauffage (travaux),Chauffage (travaux),390,226,290,141
+metier,Eclairage public,Éclairage public,201,115,141,65
+metier,Gros oeuvre,Gros œuvre,530,302,425,176
+metier,Informatique (matériel),Informatique (matériel),125,71,106,56
+metier,Ouvrage d'infrastructure,Ouvrage d'infrastructure,143,81,143,65
+metier,Nettoyage de locaux,Nettoyage de locaux,491,278,397,192
+metier,Amiante (désamiantage),Amiante (désamiantage),214,121,165,73
+metier,Surveillance,Surveillance,137,77,96,40
+metier,Maîtrise d'oeuvre,Maîtrise d’œuvre,809,451,743,237
+metier,Logiciel,Logiciel,221,123,212,83
+metier,Charpente,Charpente,240,133,212,78
+metier,Ingénierie,Ingénierie,358,196,330,94
+metier,"Carburant, hydrocarbure","Carburant, hydrocarbure",238,130,134,51
+metier,Equipement sportif,Equipement sportif,127,69,121,53
+metier,Contrôle technique,Contrôle technique,222,120,162,60
+metier,Couverture,Couverture,269,145,212,87
+metier,"Repas, traiteur","Repas, traiteur",254,135,165,70
+metier,Isolation,Isolation,116,61,76,30
+metier,Véhicules (acquisition),Véhicules (acquisition),191,99,221,81
+metier,Bâtiment,Bâtiment,736,377,694,263
+metier,Assainissement,Assainissement,489,250,446,142
+metier,Véhicules (location),Véhicules (location),104,53,87,26
+metier,Maçonnerie,Maçonnerie,178,90,184,84
+metier,Collecte sélective,Collecte sélective,109,54,68,25
+metier,Assistance à maîtrise d'ouvrage,Assistance à maîtrise d’ouvrage,434,214,396,122
+metier,Titres restaurant,Titres restaurant,120,59,97,28
+metier,"Chauffage (exploitation, entretien)","Chauffage (exploitation, entretien)",228,112,215,80
+metier,Assistance technique,Assistance technique,129,63,143,43
+metier,Ordures ménagères (prestations),Ordures ménagères (prestations),161,78,109,49
+metier,Tous corps d'état,Tous corps d’état,262,125,229,96
+metier,Génie civil,Génie civil,141,66,119,48
+metier,Canalisations,Canalisations,167,77,112,39
+metier,Alimentation en eau potable,Alimentation en eau potable,348,159,267,63
+metier,Denrées alimentaires,Denrées alimentaires,354,157,246,111
+metier,Restauration collective,Restauration collective,237,90,197,81
+metier,"Electricité, gaz (fourniture)","Electricité, gaz (fourniture)",174,64,96,34
+metier,Délégation de service public,Délégation de service public,156,53,144,29
+metier,Assurance,Assurance,1141,386,939,135
+departement,01,Ain,312,176,204,85
+departement,02,Aisne,320,196,210,96
+departement,03,Allier,166,112,128,60
+departement,04,Alpes-de-Haute-Provence,214,142,177,86
+departement,05,Hautes-Alpes,164,88,183,63
+departement,06,Alpes-Maritimes,560,387,493,280
+departement,07,Ardèche,148,100,97,47
+departement,08,Ardennes,169,98,171,87
+departement,09,Ariège,123,84,73,45
+departement,10,Aube,221,149,188,112
+departement,11,Aude,190,129,163,76
+departement,12,Aveyron,152,106,136,62
+departement,13,Bouches-du-Rhône,963,515,832,305
+departement,14,Calvados,344,183,283,127
+departement,16,Charente,174,90,151,71
+departement,17,Charente-Maritime,305,188,291,132
+departement,18,Cher,155,110,137,65
+departement,19,Corrèze,134,87,111,53
+departement,20A,Corse-du-Sud,169,124,169,101
+departement,20B,Haute-Corse,157,118,146,65
+departement,21,Côte-d’Or,309,185,250,107
+departement,22,Côtes-d’Armor,221,122,192,65
+departement,24,Dordogne,164,98,140,69
+departement,25,Doubs,290,188,279,120
+departement,26,Drôme,254,140,176,80
+departement,27,Eure,333,170,300,107
+departement,28,Eure-et-Loir,196,124,159,50
+departement,29,Finistère,417,222,304,116
+departement,30,Gard,370,231,375,152
+departement,31,Haute-Garonne,580,401,503,265
+departement,33,Gironde,673,384,616,292
+departement,34,Hérault,545,377,486,282
+departement,35,Ille-et-Vilaine,493,272,416,174
+departement,37,Indre-et-Loire,235,143,165,71
+departement,38,Isère,543,361,453,224
+departement,39,Jura,162,87,147,47
+departement,40,Landes,247,104,223,99
+departement,41,Loir-et-Cher,151,92,126,57
+departement,42,Loire,348,201,254,136
+departement,44,Loire-Atlantique,592,293,480,168
+departement,45,Loiret,379,228,293,113
+departement,47,Lot-et-Garonne,172,97,130,69
+departement,49,Maine-et-Loire,365,204,247,99
+departement,50,Manche,349,216,288,132
+departement,51,Marne,324,224,267,148
+departement,52,Haute-Marne,201,149,174,115
+departement,53,Mayenne,205,123,128,51
+departement,54,Meurthe-et-Moselle,423,281,376,196
+departement,55,Meuse,222,136,176,89
+departement,56,Morbihan,337,188,250,98
+departement,57,Moselle,496,350,432,217
+departement,58,Nièvre,144,69,144,39
+departement,59,Nord,1092,524,853,343
+departement,60,Oise,387,239,300,122
+departement,61,Orne,236,128,158,63
+departement,62,Pas-de-Calais,691,398,565,230
+departement,63,Puy-de-Dôme,275,176,188,97
+departement,64,Pyrénées-Atlantiques,224,111,181,65
+departement,65,Hautes-Pyrénées,151,93,141,58
+departement,66,Pyrénées-Orientales,240,163,206,86
+departement,67,Bas-Rhin,545,339,442,198
+departement,68,Haut-Rhin,357,211,330,132
+departement,69,Rhône,947,633,675,364
+departement,70,Haute-Saône,153,107,155,60
+departement,71,Saône-et-Loire,249,116,235,82
+departement,72,Sarthe,290,165,192,66
+departement,73,Savoie,280,192,259,118
+departement,74,Haute-Savoie,427,266,343,140
+departement,75,Paris,2088,1289,1793,822
+departement,76,Seine-Maritime,666,417,511,237
+departement,77,Seine-et-Marne,861,527,700,331
+departement,78,Yvelines,907,550,762,345
+departement,79,Deux-Sèvres,144,82,123,56
+departement,80,Somme,380,203,315,111
+departement,81,Tarn,150,82,127,53
+departement,82,Tarn-et-Garonne,121,77,131,54
+departement,83,Var,609,395,525,239
+departement,84,Vaucluse,317,164,313,125
+departement,85,Vendée,284,154,239,96
+departement,86,Vienne,205,144,147,81
+departement,87,Haute-Vienne,216,112,187,89
+departement,88,Vosges,282,180,193,104
+departement,89,Yonne,134,55,143,36
+departement,90,Territoire de Belfort,169,120,143,48
+departement,91,Essonne,831,540,679,328
+departement,92,Hauts-de-Seine,1063,673,945,461
+departement,93,Seine-Saint-Denis,991,585,770,351
+departement,94,Val-de-Marne,924,568,746,350
+departement,95,Val-d’Oise,724,453,603,264
+departement,971,Guadeloupe,329,157,237,73
+departement,972,Martinique,255,147,219,99
+departement,973,Guyane,215,125,212,66
+departement,974,La Réunion,376,222,330,116
+departement,976,Mayotte,275,172,183,60
+type_de_marche,SERVICES,Services,12259,6876,9761,3651
+type_de_marche,TRAVAUX,Travaux,5284,3054,4680,1972
+type_de_marche,FOURNITURES,Fournitures,4611,2695,3858,1810
+type_d_avis,JOUE,Avis européens (formulaire du JOUE),12500,7191,10468,4456
+type_d_avis,FNS,Avis nationaux (formulaire national standard),7936,4617,6475,2554
+type_d_avis,MAPA,Procédures adaptées (MAPA),1619,771,1270,391
