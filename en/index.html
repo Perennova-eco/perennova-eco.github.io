@@ -4,357 +4,169 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://gc.zgo.at; style-src 'unsafe-inline'; img-src 'self' data: https://perennova.goatcounter.com; connect-src https://bgpvuyowxokmksbjrske.supabase.co https://boamp-datadila.opendatasoft.com https://perennova.goatcounter.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EUDR plot file checker, free eco-design tools — Perennova</title>
-<meta name="description" content="Check EUDR plot files in your browser before you file: files are never uploaded. All Perennova offers, CBAM checker included, on one page. Free eco-design self-check below.">
+<title>My Quests (Mes Quêtes): kids chore app, less mental load</title>
+<meta name="description" content="Fewer reminders and less scorekeeping: children aged 6 to 14 tick off the day’s tasks, keep a streak and open a reward chest every successful week. Free.">
 <link rel="canonical" href="https://perennova.eu/en/">
-<style>
-  :root{
-    --ground:#F6F7F3;--surface:#FFFFFF;--surface-2:#EEF1EA;
-    --ink:#19201B;--ink-soft:#5D6861;--ink-faint:#8B958D;
-    --accent:#2E5B48;--accent-soft:#E4EBE4;--clay:#9C5A31;--clay-soft:#F2E7DE;
-    --line:#D9DED4;--line-strong:#BCC4B8;--track:#DDE2D8;
-    --disp:Spectral,Georgia,"Times New Roman",serif;
-    --body:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
-    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  }
-  @media (prefers-color-scheme:dark){
-    :root:not([data-theme="light"]){
-      --ground:#121613;--surface:#191F1B;--surface-2:#212823;
-      --ink:#E7EBE4;--ink-soft:#9AA69D;--ink-faint:#78837B;
-      --accent:#84BA9C;--accent-soft:#20302A;--clay:#D69A6E;--clay-soft:#2E2620;
-      --line:#2A312C;--line-strong:#3C463F;--track:#283029;
-    }
-  }
-  :root[data-theme="dark"]{
-    --ground:#121613;--surface:#191F1B;--surface-2:#212823;
-    --ink:#E7EBE4;--ink-soft:#9AA69D;--ink-faint:#78837B;
-    --accent:#84BA9C;--accent-soft:#20302A;--clay:#D69A6E;--clay-soft:#2E2620;
-    --line:#2A312C;--line-strong:#3C463F;--track:#283029;
-  }
-  *{box-sizing:border-box}
-  body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;margin:0;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:720px;margin:0 auto;padding-inline:20px;padding-block:48px 88px;display:flex;flex-direction:column;gap:40px}
-  p{margin:0}
-  a{color:var(--accent)}
-  *:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-  header.top{display:flex;flex-direction:column;gap:12px}
-  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-  h1{font-family:var(--disp);font-weight:600;font-size:clamp(31px,6.2vw,44px);line-height:1.11;letter-spacing:-.015em;margin:0;text-wrap:balance}
-  .lede{font-family:var(--disp);font-style:italic;font-size:19px;color:var(--ink-soft);text-wrap:balance;max-width:58ch}
-  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;color:var(--ink-faint);padding-top:6px;border-top:1px solid var(--line)}
-  .meta b{color:var(--ink-soft);font-weight:600}
-  .quiz{display:flex;flex-direction:column;gap:14px}
-  fieldset{border:1px solid var(--line);background:var(--surface);border-radius:7px;margin:0;padding:18px 20px 16px;display:flex;flex-direction:column;gap:12px}
-  fieldset.answered{border-color:var(--line-strong)}
-  legend{padding:0;display:contents}
-  .q-head{display:grid;grid-template-columns:30px 1fr;gap:13px;align-items:start}
-  .q-n{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--accent);border:1px solid var(--line-strong);border-radius:4px;text-align:center;line-height:26px;height:28px;font-variant-numeric:tabular-nums}
-  fieldset.answered .q-n{background:var(--accent);color:var(--ground);border-color:var(--accent)}
-  .q-t{font-family:var(--disp);font-weight:600;font-size:19.5px;line-height:1.3;text-wrap:balance}
-  .q-sub{display:block;font-family:var(--body);font-weight:400;font-size:14.5px;font-style:italic;color:var(--ink-soft);margin-top:3px;line-height:1.45}
-  .opts{display:flex;flex-direction:column;gap:0;padding-left:43px}
-  @media (max-width:480px){.opts{padding-left:0}}
-  .opt{display:grid;grid-template-columns:18px 1fr;gap:11px;align-items:start;padding:9px 10px 9px 8px;border-radius:5px;cursor:pointer;font-size:16px;line-height:1.45;border:1px solid transparent}
-  .opt:hover{background:var(--surface-2)}
-  .opt input{appearance:none;-webkit-appearance:none;margin:0;width:16px;height:16px;margin-top:4px;border-radius:50%;border:1.5px solid var(--line-strong);background:var(--surface);cursor:pointer;flex:none}
-  .opt input:checked{border:5px solid var(--accent);background:var(--surface)}
-  .opt:has(input:checked){background:var(--accent-soft);border-color:var(--accent)}
-  .opt:has(input:checked) span{color:var(--ink);font-weight:600}
-  .opt span{color:var(--ink-soft)}
-  .result{border:1px solid var(--line-strong);background:var(--surface);border-radius:8px;overflow:hidden;scroll-margin-top:16px}
-  .r-top{padding:20px 22px 18px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}
-  .r-label{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint)}
-  .gauge{display:flex;flex-direction:column;gap:7px}
-  .g-row{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
-  .g-score{font-family:var(--mono);font-weight:600;font-size:42px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--accent)}
-  .g-score small{font-size:17px;font-weight:400;color:var(--ink-faint);letter-spacing:0}
-  .g-count{font-family:var(--mono);font-size:12.5px;color:var(--ink-faint);font-variant-numeric:tabular-nums;white-space:nowrap}
-  .g-track{height:7px;background:var(--track);border-radius:99px;overflow:hidden}
-  .g-fill{height:100%;width:0%;background:var(--accent);border-radius:99px;transition:width .35s ease}
-  @media (prefers-reduced-motion:reduce){.g-fill{transition:none}}
-  .g-bands{display:grid;grid-template-columns:30fr 25fr 20fr 25fr;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--ink-faint)}
-  .g-bands span{border-left:1px solid var(--line);padding-left:5px}
-  .g-bands span:first-child{border-left:none;padding-left:0}
-  .g-bands span.on{color:var(--accent);font-weight:600}
-  .verdict{font-family:var(--disp);font-size:21px;font-weight:600;line-height:1.3;text-wrap:balance}
-  .verdict-sub{font-size:16px;color:var(--ink-soft);line-height:1.5}
-  .r-body{padding:18px 22px 20px;display:flex;flex-direction:column;gap:14px}
-  .levers{display:flex;flex-direction:column;gap:10px}
-  .lever{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;border-left:3px solid var(--clay);background:var(--clay-soft);padding:11px 14px;border-radius:0 5px 5px 0}
-  .lever-rank{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--clay);white-space:nowrap}
-  .lever-txt{font-size:15.5px;line-height:1.45}
-  .lever-txt b{font-weight:600}
-  .idle{color:var(--ink-soft);font-size:15.5px;line-height:1.5}
-  .cta{border:1px solid var(--line);background:var(--surface-2);border-radius:8px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
-  .cta h2{font-family:var(--disp);font-weight:600;font-size:22px;margin:0;line-height:1.25;text-wrap:balance}
-  .cta p{font-size:16px;color:var(--ink-soft);line-height:1.5}
-  .fine{font-family:var(--disp);font-style:italic;font-size:15px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:16px;line-height:1.5;display:flex;flex-direction:column;gap:8px}
+<meta property="og:type" content="website">
+<meta property="og:title" content="My Quests (Mes Quêtes): kids chore app, less mental load">
+<meta property="og:description" content="Fewer reminders and less scorekeeping: children aged 6 to 14 tick off the day’s tasks, keep a streak and open a reward chest every successful week. Free.">
+<meta property="og:url" content="https://perennova.eu/en/">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Perennova">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"My Quests (Mes Quêtes)","alternateName":"Mes Quêtes","url":"https://perennova.eu/en/","inLanguage":"en","description":"Family app: the child ticks off the day’s tasks, keeps a streak and opens a reward chest every successful week (five days out of seven). For children aged 6 to 14.","applicationCategory":"LifestyleApplication","installUrl":"https://mes-quetes-famille.netlify.app/","operatingSystem":"Android, Web","isAccessibleForFree":true,"downloadUrl":"https://play.google.com/store/apps/details?id=family.myquests.app","sameAs":["https://play.google.com/store/apps/details?id=family.myquests.app"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Perennova","url":"https://perennova.eu/","email":"contact@perennova.eu"}}</script>
+<style>:root{--ground:#F6F8F6;--surface:#FFF;--surface-2:#EFF3F0;--ink:#14201C;--ink-soft:#57685F;--ink-faint:#8A9A91;--rule:#D8E0DB;--rule-strong:#A9B7B0;--accent:#0F6B52;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--disp:"Arial Narrow",Helvetica,sans-serif;--body:system-ui,-apple-system,Segoe UI,sans-serif}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#0D1311;--surface:#141C19;--surface-2:#1B2420;--ink:#E3EAE6;--ink-soft:#9DAEA6;--ink-faint:#6F8079;--rule:#243029;--rule-strong:#3A4A42;--accent:#4FC095}}:root[data-theme="dark"]{--ground:#0D1311;--surface:#141C19;--surface-2:#1B2420;--ink:#E3EAE6;--ink-soft:#9DAEA6;--ink-faint:#6F8079;--rule:#243029;--rule-strong:#3A4A42;--accent:#4FC095}
+*{box-sizing:border-box}body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:24px}
+.sub{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft)}
+p{margin:0;max-width:70ch}.note{font-size:14px;color:var(--ink-soft)}
+h2{font-family:var(--disp);font-size:20px;margin:0}
+button,a.btn{display:inline-block;font:600 16px/1.2 var(--body);padding:11px 18px;min-height:44px;border:1px solid var(--accent);background:var(--accent);color:var(--ground);text-decoration:none;border-radius:4px;cursor:pointer}
+button:focus-visible,a.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+footer{font-family:var(--mono);font-size:11px;color:var(--ink-faint);border-top:1px solid var(--rule);padding-top:14px;line-height:1.7}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+.nav{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 14px}
+.nav a{text-decoration:none}.nav a[aria-current]{color:var(--ink);font-weight:700}
+.hero{display:flex;flex-direction:column;gap:10px}
+.hero h1{font-family:var(--disp);font-size:clamp(28px,6.5vw,44px);margin:0;line-height:1.08}
+.carte{border:1px solid var(--accent);background:var(--surface);padding:18px 16px;border-radius:4px;display:flex;flex-direction:column;gap:12px}
+.liste{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:68ch}
+form.inscr{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;align-items:stretch}
+.inscr input[type=email]{flex:1 1 240px;min-height:44px;padding:10px 12px;font-size:16px;border:1px solid var(--rule-strong);background:var(--surface-2);color:var(--ink);border-radius:4px}
+section{display:flex;flex-direction:column;gap:12px}
+/*G261102-C*/
+:root{--accent:#1E4032;--ink-faint:#58695F;--disp:Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#7DB59E;--ink-faint:#8FA49A}}:root[data-theme="dark"]{--accent:#7DB59E;--ink-faint:#8FA49A}
+.hero h1{font-weight:700;letter-spacing:-.01em}
+.hero .o-sous{font-size:17px;max-width:36ch;line-height:1.5}
+.carte h2{font-size:20px;line-height:1.25}
+.mq-pas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 0;padding:0;list-style:none}
+.mq-pas li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:14px;line-height:1.3;color:var(--ink-soft)}
+.mq-pas svg{color:var(--accent);fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.hero details{font-size:14.5px;color:var(--ink-soft);max-width:62ch}.hero summary{cursor:pointer;padding:11px 0}
+.hero summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.mq-cle{font-weight:600}
+/*G261116-C*/
+.hero .btn{padding:12px 12px;letter-spacing:-.005em}
+.hero .mq-pas{margin:4px 0 2px;max-width:560px}
+.wrap>.pn-marque+.nav{margin-top:-18px}
+@media (min-width:760px){.wrap>.pn-marque{margin-bottom:-68px}.wrap>.pn-marque+.nav{margin-top:0}.wrap>.nav{align-self:flex-end;min-height:44px;align-items:center}}
+.pn-marque{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--accent);text-decoration:none;font:700 15px/1 Georgia,"Times New Roman",serif;letter-spacing:.2em;align-self:flex-start}.pn-marque svg{fill:none;stroke:currentColor;stroke-width:6.2;stroke-linecap:round;stroke-linejoin:round}.pn-marque:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232E5B48'/%3E%3Cpath d='M16 24c0-6 3-9 7-10-1 6-3 9-7 10zM16 24c0-6-3-9-7-10 1 6 3 9 7 10z' fill='%23E4EBE4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E4032'/%3E%3Cg transform='translate(6.2 4.6) scale(.2)' fill='none' stroke='%237DB59E' stroke-width='6.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M52.3 107C30 92 3 70 3.1 44 3 18 22 3.1 40 3.1c10 0 20 5 25 12.9 5-6 12-8.5 18-7.5 10 1.5 14.6 16.5 14.5 31.5 0 28-25.2 52-45.2 67z'/%3E%3Cpath d='M52.3 107V32M52.3 77 24.2 55M52.3 61l25-19.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="alternate" hreflang="fr" href="https://perennova.eu/">
+<link rel="alternate" hreflang="en" href="https://perennova.eu/en/">
+<link rel="alternate" hreflang="x-default" href="https://perennova.eu/">
+<script>(function(){try{var h=location.hash.slice(1);if(/^(quiz|result|score|count|fill|bands|verdict|verdict-sub|levers|f[0-7]|q[0-7]o[0-3])$/.test(h)){location.replace('/en/offers/#'+h);}}catch(e){}})();</script>
 </head>
 <body>
-<div class="wrap">
-
-<style>
-.offres{display:flex;flex-direction:column;gap:12px}
-.offres .o-sur{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.offres .o-sous{font-size:17px;color:var(--ink)}
-.o-carte{display:flex;flex-direction:column;gap:4px;min-height:44px;border:1px solid var(--accent);background:var(--surface);padding:12px 14px;text-decoration:none;color:var(--ink);border-radius:7px}
-.o-carte b{font-size:18px;line-height:1.3}
-.o-carte span{font-size:15px;color:var(--ink-soft);line-height:1.45}
-.o-carte em{font-style:normal;font-weight:700;color:var(--accent);font-size:15.5px}
-.o-carte:hover,.o-carte:focus-visible{background:var(--accent-soft)}
-.offres .o-gratuit{font-size:15px;color:var(--ink-soft);line-height:1.9}
-header.top h2.h1b{font-family:var(--disp);font-weight:600;font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0}
-/* G261026-A cartes d offre */
-.o-carte{border-radius:4px;padding:14px 16px;gap:6px}
-.o-carte b,.o-carte span{text-wrap:pretty}
-.o-carte em{margin-top:2px;text-wrap:balance}
-.o-carte:hover em,.o-carte:focus-visible em{text-decoration:underline;text-underline-offset:3px}
-@media (prefers-reduced-motion:no-preference){.o-carte{transition:background-color .15s ease,border-color .15s ease}}
-/* fin G261026-A */
-</style>
-<section class="offres" aria-labelledby="offres-titre" data-conv="C261020-1">
-<p class="o-sur" data-mq-en="J50">Perennova · in English</p>
-<h1 id="offres-titre">Perennova offers</h1>
-<p class="o-sous">My Quests (Mes Quêtes), a free family chore app, now in English. Our tools for professionals are on All offers.</p>
-<a class="o-carte" href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-ouvrir-appli"><b>My Quests (Mes Quêtes) · fewer things to remind your kids</b><span>The app reminds children of the day’s tasks; they tick them off, and the streak and weekly reward chest count themselves. Free, no ads; a first name is enough for a child.</span><em>Try it free: create my family →</em></a>
-<p class="o-gratuit">Android: <a href="https://play.google.com/store/apps/details?id=family.myquests.app&amp;hl=en&amp;referrer=utm_source%3Dmq-en-accueil" rel="noopener" data-goatcounter-click="mq-en-play">My Quests on Google Play</a></p>
-<p class="o-gratuit">Free printable: <a href="/en/chore-chart/" data-goatcounter-click="accueil-en-vers-chore-chart">kids chore chart and routine chart (A4 PDF)</a></p>
-<p class="o-gratuit"><a href="/en/offers/" data-goatcounter-click="accueil-en-vers-offers">All offers →</a></p>
-<p class="o-gratuit">Free: <a href="/en/eudr/">check one plot file</a> · <a href="/en/eudr/errors/">plot file rejected by TRACES: the fix for each error</a> · <a href="#quiz">eight trade-off questions</a> for product teams (below) · <a href="/en/scanner/">page weight scanner</a> · <a href="/" hreflang="fr" lang="fr">Version française</a></p>
+<div class="wrap" data-mq="J50" data-mq-en="J50" data-conv="C261020-1">
+<a class="pn-marque" href="/en/" aria-label="Perennova, home" lang="en"><svg width="22" height="24" viewBox="0 0 102 113" aria-hidden="true"><path d="M52.3 107C30 92 3 70 3.1 44 3 18 22 3.1 40 3.1c10 0 20 5 25 12.9 5-6 12-8.5 18-7.5 10 1.5 14.6 16.5 14.5 31.5 0 28-25.2 52-45.2 67z"/><path d="M52.3 107V32M52.3 77 24.2 55M52.3 61l25-19.5"/></svg><span>PERENNOVA</span></a>
+<nav class="nav" aria-label="Perennova"><a href="/en/" aria-current="page">My Quests</a><a href="/" hreflang="fr" lang="fr">Français</a></nav>
+<section class="hero" id="offres-titre" aria-labelledby="mq-titre">
+<p class="sub">My Quests app (Mes Quêtes), by Perennova</p>
+<h1 id="mq-titre">My Quests: fewer things to remind, your kids keep up with their daily tasks on their own</h1>
+<p class="o-sous">The app reminds children of the day’s quests; they tick them off themselves, and the streak and the weekly chest count themselves. You set up the quests once.</p>
+<p><a class="btn" href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-ouvrir-appli">Try it free: create my family</a></p>
+<p class="note">On Android: <a href="https://play.google.com/store/apps/details?id=family.myquests.app&amp;hl=en&amp;referrer=utm_source%3Dmq-en-accueil" rel="noopener" data-goatcounter-click="mq-en-play">My Quests on Google Play</a></p>
+<p class="mq-fondateurs" style="font-size:.9em;margin-top:.35em;opacity:.85">Families who sign up before 15 February 2027: every feature free, for life.</p>
+<ul class="mq-pas"><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 24l5 5 9-10"/></svg>The day’s quests</li><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41c-7 0-12-5-12-11 0-6 5-9 6-16 4 3 6 6 6 10 2-2 3-4 3-7 5 4 9 8 9 13 0 6-5 11-12 11z"/></svg>A streak</li><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="20" width="32" height="18" rx="3"/><path d="M8 20c0-6 4-10 10-10h12c6 0 10 4 10 10"/><path d="M8 27h32"/><rect x="21" y="24" width="6" height="7" rx="1.5"/></svg>A chest every week</li></ul>
+<details class="mq-donnees"><summary>Your child’s data: a first name is enough · ages 6-14 · no ads</summary><p>No surname, email or photo of the child; the age range is optional. Data hosted in the EU; a parent can delete the family at any time from the app. <a href="https://mes-quetes-famille.netlify.app/confidentialite.html" rel="noopener" data-goatcounter-click="mq-en-confidentialite">App privacy policy</a></p></details>
 </section>
-  <header class="top">
-    <div class="eyebrow">Perennova · free tool</div>
-    <h2 class="h1b">Eight trade-off questions</h2>
-    <p class="lede">The environmental self-check a product team can actually finish in four minutes — not a 78-criteria audit.</p>
-    <div class="meta">
-      <span><b>8</b> questions</span>
-      <span><b>4</b> minutes</span>
-      <span>no sign-up</span>
-      <span>your answers stay in your browser</span>
-    </div>
-  </header>
+<section class="carte" id="pro" hidden aria-labelledby="pro-titre">
+<h2 id="pro-titre">Do you support families?</h2>
+<p>See the app as a family will see it, without creating an account: the demo opens with the code DEMO42.</p>
+<p><a class="btn" href="https://mes-quetes-famille.netlify.app/?demo=1" rel="noopener" data-goatcounter-click="mq-en-pro-demo">See the demo</a></p>
+<p>Each family then creates its own, for free, from this page. A question or feedback: <a href="mailto:contact@perennova.eu?subject=My%20Quests" data-goatcounter-click="mq-en-pro-contact">contact@perennova.eu</a>.</p>
+</section>
+<script>(function(){try{var r=new URLSearchParams(location.search).get('ref')||'';if(/^mq-(pro|asso)-|^mq-(asso|efa|admr|cler|ufal|ffdys|afc|fdf|fnepe|fr81|jumeaux|tdahfocus|unaf|na78)$/.test(r)){document.getElementById('pro').hidden=false;}}catch(e){}})();</script>
 
-  <form class="quiz" id="quiz"></form>
+<section class="carte" id="liste" aria-labelledby="liste-titre">
+<h2 id="liste-titre">Hear first: the founding families list</h2>
 
-  <div class="result" id="result" aria-live="polite">
-    <div class="r-top">
-      <div class="gauge">
-        <div class="r-label">Product trade-off score</div>
-        <div class="g-row">
-          <div class="g-score" id="score">—<small> / 100</small></div>
-          <div class="g-count" id="count">0 / 8 answered</div>
-        </div>
-        <div class="g-track"><div class="g-fill" id="fill"></div></div>
-        <div class="g-bands" id="bands">
-          <span>0–30 unaddressed</span>
-          <span>31–55 reflexes</span>
-          <span>56–75 practice</span>
-          <span>76–100 mature</span>
-        </div>
-      </div>
-      <div>
-        <p class="verdict" id="verdict">Answer the eight questions.</p>
-        <p class="verdict-sub" id="verdict-sub">The score updates as you go, in your browser. Answer for the team and the product you actually have, not the one you wish you had — a flattering score helps nobody.</p>
-      </div>
-    </div>
-    <div class="r-body">
-      <div class="r-label">Your two priority levers</div>
-      <div class="levers" id="levers">
-        <p class="idle">They appear here: your two weakest answers, put back in order of leverage — from the most powerful (not building the feature) to the least (optimising hosting).</p>
-      </div>
-    </div>
-  </div>
+<form id="mq-form" class="inscr" novalidate>
+<label for="mq-email" class="sub" style="flex-basis:100%">A parent’s email address</label>
+<input id="mq-email" name="email" type="email" required autocomplete="email" placeholder="name@example.com">
+<button type="submit" id="mq-bouton">Sign me up</button>
+</form>
+<p id="mq-retour" role="status" aria-live="polite"></p><p class="mq-cle">Free, no credit card, no commitment. My Quests is under active development.</p><p>Want to try it right away? <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-liste-ouvrir-appli">Open My Quests and create your family →</a></p><p>Families on the list hear about new features first.</p>
+<p class="note">Your address is only used to let you know about the opening. It is never sold or passed on; a deletion request to contact@perennova.eu is handled with no conditions. <a href="/mentions-legales/" hreflang="fr">Legal notice (in French)</a>.</p>
+</section>
 
-  <div class="cta">
-    <h2>Where this comes from</h2>
-    <p>It is the free extract of a paid kit that is no longer offered. The eight questions stay free. A question or a disagreement: <a href="mailto:contact@perennova.eu">contact@perennova.eu</a>.</p>
-  </div>
+<section aria-labelledby="install-titre">
+<h2 id="install-titre">Install My Quests on a phone</h2>
+<ul class="liste">
+<li><strong>iPhone</strong>: open <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-iphone">the app</a> in Safari, tap Share, then “Add to Home Screen”. Reopen it from the icon to get reminders.</li>
+<li><strong>Android</strong>: <a href="https://play.google.com/store/apps/details?id=family.myquests.app&amp;hl=en&amp;referrer=utm_source%3Dmq-en-install" rel="noopener" data-goatcounter-click="mq-en-install-play">install My Quests from Google Play</a>, for free. Without Google Play: <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-android">the app</a> in Chrome, ⋮, “Add to Home screen”.</li>
+<li><strong>Computer</strong>: <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-web">open the app</a> in your browser, nothing to install.</li>
+</ul>
+<p class="note">Prefer paper to start? <a href="/en/chore-chart/" data-goatcounter-click="accueil-en-vers-chore-chart">Free printable chore and routine charts (A4 PDF)</a>, with a QR code to the app.</p>
+</section>
 
-  <div class="cta">
-    <h2>Check a real page</h2>
-    <p>A scoring grid says what is required; it does not say whether it is delivered. The <a href="/en/scanner/">eco-design scanner</a> measures what a public page actually costs to load — bytes downloaded, requests, third-party dependencies — and fills in a score out of 20, each point backed by the measured fact.</p>
-    <p><a href="/en/barometer/">October 2026 barometer: homepage weight of France’s 20 largest cities</a></p>
-  </div>
+<section aria-labelledby="comment-titre">
+<h2 id="comment-titre">How it works</h2>
+<ol class="liste">
+<li>You create each child’s quests, required or bonus, and the time of their evening reminder.</li>
+<li>The child ticks off their quests on their phone; you can also tick them off for them.</li>
+<li>Each successful day extends their streak. Five successful days out of seven open the week’s chest, and successful weeks in a row raise their level.</li>
+<li>On a bad day, a bonus quest works as a joker and protects the streak.</li>
+</ol>
+</section>
 
-  <div class="fine">
-    <p>This is neither an audit nor a compliance check. It is derived from the French public reference framework for sustainable digital services, the RGESN — 78 criteria, published by Arcep and Arcom with ADEME, free and public: <a href="https://ecoresponsable.numerique.gouv.fr">ecoresponsable.numerique.gouv.fr</a>. Start there if your goal is an audit.</p>
-    <p>The weighting behind the questions leans on the ADEME–Arcep study finding that <strong>user devices accounted for 64–92% of the footprint</strong> of digital services depending on the indicator (2022 edition; the January 2025 update, which counts data centres located abroad, puts devices at 50% of the carbon footprint) — which is why “don't push people to replace their hardware” outranks “optimise the server”.</p>
-    <p>MIT licence, one HTML file. Your answers never leave your browser; the site counts visits with a cookie-free tool that stores no IP address (GoatCounter). Source: <a href="https://github.com/perennova-eco/perennova-eco.github.io">github.com/perennova-eco</a> · French version: <a href="https://perennova.eu/produit/">perennova.eu/produit</a> · A question or a disagreement with a question: <a href="mailto:contact@perennova.eu">contact@perennova.eu</a>.</p>
-    <p><a href="/en/offers/" data-goatcounter-click="pied-vers-offres-en">All offers</a> · <a href="/mentions-legales/" hreflang="fr">Mentions légales (legal notice, in French)</a></p>
-  </div>
+<section aria-labelledby="diff-titre">
+<h2 id="diff-titre">What sets it apart</h2>
+<ul class="liste">
+<li><strong>A forgiving rule</strong>: the week is won at five days out of seven, not seven. One slip does not wipe everything out.</li>
+<li><strong>Rewards chosen with your children</strong>, real or in the app, not an imposed shop.</li>
+<li><strong>Children suggest their ideas</strong> from the app and see the answer: that is how the app has grown since September.</li>
+<li><strong>Designed in France, available in English</strong>, for children aged 6 to 14.</li>
+<li><strong>Data kept to a minimum</strong>: a first name for the child (their age range if you wish), no ads, no messaging, hosted in the European Union.</li>
+</ul>
+</section>
 
-</div>
+<section aria-labelledby="ou-titre">
+<h2 id="ou-titre">Where the app stands</h2>
+<p>My Quests has been used since September 2026 by a family with two children, who shaped it version after version. It is now opening to other families. The Android app has been on Google Play since December 2026; on iPhone, it installs right now from Safari.</p>
+</section>
 
+<section aria-labelledby="dev-titre">
+<h2 id="dev-titre">Free and under active development</h2>
+<p>My Quests is free, for every child, with no credit card and no commitment. It is under active development: families who sign up get it first and tell us what worked and what did not.</p>
+<p><a class="btn" href="#liste" data-goatcounter-click="mq-en-prix-vers-liste">Join the list</a></p>
+</section>
+
+<footer>
+My Quests (Mes Quêtes) is published by Perennova, a French micro-business. The site and the app are built with an AI agent and reviewed by a person.<br>
+contact@perennova.eu · <a href="/en/chore-chart/" data-goatcounter-click="mq-en-pied-printable">Printable chore chart</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (in French)</a> · <a href="/conditions-de-vente/" hreflang="fr">Terms of sale</a> · <a href="/en/offers/" data-goatcounter-click="accueil-en-vers-offers">Other Perennova tools</a>
+<span hidden aria-hidden="true"><span id="quiz"></span><span id="result"></span><span id="score"></span><span id="count"></span><span id="fill"></span><span id="bands"></span><span id="verdict"></span><span id="verdict-sub"></span><span id="levers"></span></span>
+</footer>
 <script>
 (function(){
-  var QS = [
-    { t:"What measured usage justifies the next feature you ship?",
-      s:"Not expected usage. Observed usage.",
-      rank:1, lever:"Don't build the feature",
-      fix:"Require a usage number before development, not after. Failing that, a reduced-scope test with a written threshold.",
-      o:["No number — an internal or customer request was enough",
-         "A hunch backed by qualitative feedback",
-         "Observed usage of an equivalent, here or elsewhere",
-         "A measured test is planned before rollout, with a threshold"] },
-
-    { t:"What have you removed from the product in the last six months?",
-      s:"A team that has removed nothing isn't making trade-offs, it's stacking.",
-      rank:1, lever:"Don't build the feature",
-      fix:"Put a removal review on the same cadence as your review of additions. Without it, scope only grows.",
-      o:["Nothing",
-         "Dead code, no user-visible feature",
-         "One or two lightly used features",
-         "A removal review exists, on the same cadence as additions"] },
-
-    { t:"Do you know the oldest device your product actually works on?",
-      s:"User devices account for 50% of the carbon footprint of digital services (ADEME–Arcep, January 2025 update); 64–92% depending on the indicator in the 2022 edition.",
-      rank:2, lever:"Don't exclude old devices",
-      fix:"Write down the minimum hardware profile, then buy a six-year-old second-hand phone and test on it. Emulators lie about memory and heat.",
-      o:["No, and it isn't written down anywhere",
-         "A minimum profile exists on paper, never verified",
-         "Documented, and tested on an emulator",
-         "Documented, and tested on a real old device"] },
-
-    { t:"How heavy is your main screen, and who knows?",
-      s:"An order of magnitude is enough; a total blank is the signal.",
-      rank:3, lever:"Cut the weight of media and data",
-      fix:"Set a numeric weight budget on the main screen and make the build fail when it is exceeded. A ceiling that stops nothing is not a ceiling.",
-      o:["Nobody has measured it",
-         "Measured once, never tracked since",
-         "Measured and tracked, but with no ceiling",
-         "An explicit weight budget that fails the build"] },
-
-    { t:"What happens to data you collect and never use?",
-      s:"Collected, transferred, stored, backed up — indefinitely.",
-      rank:3, lever:"Cut the weight of media and data",
-      fix:"A retention period per data type, enforced automatically. And the prior question: does this collection serve a named use?",
-      o:["It stays, with no time limit",
-         "It gets purged when somebody remembers",
-         "A retention period is defined per data type",
-         "Defined, enforced automatically, and reviewed periodically"] },
-
-    { t:"Bad network, old phone: what does the user see?",
-      s:"This is the question that decides who stays in your user base.",
-      rank:2, lever:"Don't exclude old devices",
-      fix:"Make the main journey the scope of your degraded version, and test it in real conditions — not just locally on fibre.",
-      o:["A blank page, or a load that never completes",
-         "It works, very slowly",
-         "A degraded version exists on some journeys",
-         "A degraded version covers the main journey, and it is tested"] },
-
-    { t:"What triggers the removal of a feature you ship?",
-      s:"A feature with no kill criterion is permanent by default.",
-      rank:1, lever:"Don't build the feature",
-      fix:"Write the kill criterion into the ticket at launch: a usage threshold and a date. Decided later, it is never decided.",
-      o:["Nothing — once shipped, it stays",
-         "A case-by-case decision, later",
-         "A usage threshold, with no date",
-         "A usage threshold and a date, written in the ticket"] },
-
-    { t:"When you make something lighter, do you measure the total effect or the per-user one?",
-      s:"A unit gain multiplied by a rise in usage can be a net loss.",
-      rank:4, lever:"Simplify the journey and measure in absolute terms",
-      fix:"Reason about the gain in absolute terms over the period, not per user, and check whether the lightening increased usage. That is the rebound effect, and it cancels real gains.",
-      o:["We don't measure afterwards",
-         "Per user only",
-         "In absolute terms, measured once",
-         "In absolute terms, tracked over time, rebound effect included"] }
-  ];
-
-  var BANDS = [
-    { max:30, v:"Unaddressed.",
-      s:"Don't spread yourself thin. Take functional restraint and user devices alone, and deliberately ignore everything else for two quarters. A team attacking all five families at once holds none of them." },
-    { max:55, v:"Handled by individual reflexes.",
-      s:"It rests on two or three people who happen to think about it. The next step is to formalise three things: a weight budget, a minimum hardware profile, and a named owner with allocated time." },
-    { max:75, v:"A real practice, but not tooled.",
-      s:"The trade-offs get made; they don't get measured over time. Move to quarterly tracking and publish your sustainability statement — without it, no public claim on the subject is defensible." },
-    { max:100, v:"Mature practice.",
-      s:"You have outgrown what this short grid can measure. Go to the 78 criteria of the RGESN and aim for the audit. Watch the trajectory trap: holding 60 for four quarters beats hitting 85 for the length of an audit." }
-  ];
-
-  var quiz = document.getElementById('quiz');
-  var html = '';
-  QS.forEach(function(q,i){
-    html += '<fieldset id="f'+i+'"><legend><div class="q-head">'
-         +  '<div class="q-n">'+(i+1)+'</div>'
-         +  '<div class="q-t">'+q.t+'<span class="q-sub">'+q.s+'</span></div>'
-         +  '</div></legend><div class="opts">';
-    q.o.forEach(function(o,j){
-      html += '<label class="opt" for="q'+i+'o'+j+'">'
-           +  '<input type="radio" id="q'+i+'o'+j+'" name="q'+i+'" value="'+j+'">'
-           +  '<span>'+o+'</span></label>';
-    });
-    html += '</div></fieldset>';
+  var f=document.getElementById('mq-form'); if(!f) return;
+  var champ=document.getElementById('mq-email'), bouton=document.getElementById('mq-bouton'), retour=document.getElementById('mq-retour');
+  var ref=''; try{ref=(new URLSearchParams(location.search).get('ref')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,37);}catch(e){}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=(champ.value||'').trim();
+    if(email.indexOf('@')<1||email.indexOf('.')<0){retour.textContent="This address does not look valid.";return;}
+    bouton.disabled=true; retour.textContent="Sending…";
+    fetch('https://bgpvuyowxokmksbjrske.supabase.co/functions/v1/perennova-veille',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:'mesquetes-fondatrice:en'+(ref?'-'+ref:'')})})
+    .then(function(r){return r.json().catch(function(){return {};}).then(function(j){
+      if(r.ok&&j.ok){retour.textContent="Done: you will get your access by email.";champ.value='';pvEvent('mq-en-liste-ok');}
+      else{retour.textContent="Sign-up failed. Write to contact@perennova.eu.";bouton.disabled=false;pvEvent('mq-en-liste-echec');}
+    });}).catch(function(){retour.textContent="Sign-up failed. Write to contact@perennova.eu.";bouton.disabled=false;pvEvent('mq-en-liste-echec');});
   });
-  quiz.innerHTML = html;
-
-  var elScore=document.getElementById('score'),elCount=document.getElementById('count'),
-      elFill=document.getElementById('fill'),elVerd=document.getElementById('verdict'),
-      elSub=document.getElementById('verdict-sub'),elLev=document.getElementById('levers'),
-      bands=document.getElementById('bands').querySelectorAll('span');
-
-  function update(){
-    var vals=[],answered=0,total=0;
-    QS.forEach(function(q,i){
-      var c=quiz.querySelector('input[name="q'+i+'"]:checked');
-      var v=c?parseInt(c.value,10):null;
-      vals.push(v);
-      document.getElementById('f'+i).classList.toggle('answered', c!==null);
-      if(c){answered++;total+=v;}
-    });
-    elCount.textContent = answered + ' / 8 answered';
-
-    if(answered===0){
-      elScore.innerHTML='—<small> / 100</small>';
-      elFill.style.width='0%';
-      bands.forEach(function(b){b.classList.remove('on');});
-      elVerd.textContent='Answer the eight questions.';
-      elSub.textContent="The score updates as you go, in your browser. Answer for the team and the product you actually have, not the one you wish you had — a flattering score helps nobody.";
-      elLev.innerHTML='<p class="idle">They appear here: your two weakest answers, put back in order of leverage — from the most powerful (not building the feature) to the least (optimising hosting).</p>';
-      return;
-    }
-
-    var score=Math.round(total/(answered*3)*100);
-    elScore.innerHTML=score+'<small> / 100</small>';
-    elFill.style.width=score+'%';
-
-    var bi=0;
-    for(var k=0;k<BANDS.length;k++){ if(score<=BANDS[k].max){ bi=k; break; } }
-    bands.forEach(function(b,k){ b.classList.toggle('on', k===bi); });
-
-    if(answered<8){
-      elVerd.textContent='Partial score on '+answered+' question'+(answered>1?'s':'')+'.';
-      elSub.textContent=(8-answered)+' answer'+((8-answered)>1?'s':'')+' missing. The full verdict and your two priority levers appear once all eight are done.';
-    } else {
-      elVerd.textContent=BANDS[bi].v;
-      elSub.textContent=BANDS[bi].s;
-    }
-
-    var ranked=QS.map(function(q,i){return {q:q,v:vals[i],i:i};})
-                 .filter(function(x){return x.v!==null;})
-                 .sort(function(a,b){return (a.v-b.v)||(a.q.rank-b.q.rank)||(a.i-b.i);})
-                 .slice(0,2);
-
-    if(answered<3){
-      elLev.innerHTML='<p class="idle">'+(3-answered)+' more answer'+((3-answered)>1?'s':'')+' and your two priority levers are computed.</p>';
-    } else {
-      elLev.innerHTML=ranked.map(function(x){
-        return '<div class="lever"><div class="lever-rank">Lever '+x.q.rank+'</div>'
-             + '<div class="lever-txt"><b>'+x.q.lever+'.</b> '+x.q.fix+'</div></div>';
-      }).join('');
-    }
-  }
-
-  quiz.addEventListener('change',update);
-  update();
 })();
 </script>
-</body>
+</div>
+<script>
+function pvEvent(nom){try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:nom,title:nom,event:true});}}catch(e){}}
+</script>
 <script>(function(){try{if(location.hash==='#toggle-goatcounter'){history.replaceState(null,'',location.pathname+location.search);}var L=window.localStorage,U='https://bgpvuyowxokmksbjrske.supabase.co/functions/v1/perennova-proprio',m=location.hash.match(/^#proprietaire=([A-Za-z0-9_-]{8,64})$/),P=function(k){return fetch(U,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:k,p:location.pathname}),keepalive:true});};if(m){history.replaceState(null,'',location.pathname+location.search);P(m[1]).then(function(r){return r.json();}).then(function(j){if(j&&j.ok===true){L.setItem('pn_owner',m[1]);L.setItem('skipgc','t');alert('Appareil marqué propriétaire : ses passages ne sont plus comptés.');}}).catch(function(){});return;}var k=L.getItem('pn_owner');if(k){P(k).then(function(r){if(r.status===403){L.removeItem('pn_owner');L.removeItem('skipgc');}}).catch(function(){});}}catch(e){}})();</script>
 <script data-goatcounter="https://perennova.goatcounter.com/count"
         async src="https://gc.zgo.at/count.v5.js"
         crossorigin="anonymous"
         integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
+</body>
 </html>
