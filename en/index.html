@@ -53,6 +53,18 @@ section{display:flex;flex-direction:column;gap:12px}
 .wrap>.pn-marque+.nav{margin-top:-18px}
 @media (min-width:760px){.wrap>.pn-marque{margin-bottom:-68px}.wrap>.pn-marque+.nav{margin-top:0}.wrap>.nav{align-self:flex-end;min-height:44px;align-items:center}}
 .pn-marque{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--accent);text-decoration:none;font:700 15px/1 Georgia,"Times New Roman",serif;letter-spacing:.2em;align-self:flex-start}.pn-marque svg{fill:none;stroke:currentColor;stroke-width:6.2;stroke-linecap:round;stroke-linejoin:round}.pn-marque:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/*G261214-C*/
+.wrap>section:not(.hero){margin-top:16px}
+.hero{gap:12px}.hero .o-sous{font-size:16px;color:var(--ink-soft)}
+.hero .mq-fondateurs{opacity:1!important;font-size:14px!important;margin:0!important;align-self:flex-start;padding:8px 12px;border-radius:10px;background:var(--surface-2);color:var(--ink)}
+section>h2{font-size:22px;line-height:1.25}
+.liste{gap:10px}.liste li::marker{color:var(--accent);font-weight:700}
+.pli>summary{cursor:pointer;padding:11px 0;min-height:44px;color:var(--accent);font-weight:600}
+.pli>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.pli[open]>summary{margin-bottom:6px}
+.mq-etapes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 8px;margin:0;padding:0;list-style:none;max-width:680px}
+@media (min-width:600px){.mq-etapes{grid-template-columns:repeat(4,1fr)}}
+.mq-etapes li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:14.5px;line-height:1.3}
+.mq-etapes svg{color:var(--accent);fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E4032'/%3E%3Cg transform='translate(6.2 4.6) scale(.2)' fill='none' stroke='%237DB59E' stroke-width='6.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M52.3 107C30 92 3 70 3.1 44 3 18 22 3.1 40 3.1c10 0 20 5 25 12.9 5-6 12-8.5 18-7.5 10 1.5 14.6 16.5 14.5 31.5 0 28-25.2 52-45.2 67z'/%3E%3Cpath d='M52.3 107V32M52.3 77 24.2 55M52.3 61l25-19.5'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="alternate" hreflang="fr" href="https://perennova.eu/">
@@ -96,26 +108,32 @@ section{display:flex;flex-direction:column;gap:12px}
 
 <section aria-labelledby="install-titre">
 <h2 id="install-titre">Install My Quests on a phone</h2>
+<details class="pli"><summary>iPhone, Android or computer: the steps</summary>
 <ul class="liste">
 <li><strong>iPhone</strong>: open <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-iphone">the app</a> in Safari, tap Share, then “Add to Home Screen”. Reopen it from the icon to get reminders.</li>
 <li><strong>Android</strong>: <a href="https://play.google.com/store/apps/details?id=family.myquests.app&amp;hl=en&amp;referrer=utm_source%3Dmq-en-install" rel="noopener" data-goatcounter-click="mq-en-install-play">install My Quests from Google Play</a>, for free. Without Google Play: <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-android">the app</a> in Chrome, ⋮, “Add to Home screen”.</li>
 <li><strong>Computer</strong>: <a href="https://mes-quetes-famille.netlify.app/" rel="noopener" data-goatcounter-click="mq-en-install-web">open the app</a> in your browser, nothing to install.</li>
 </ul>
+</details>
 <p class="note">Prefer paper to start? <a href="/en/chore-chart/" data-goatcounter-click="accueil-en-vers-chore-chart">Free printable chore and routine charts (A4 PDF)</a>, with a QR code to the app.</p>
 </section>
 
 <section aria-labelledby="comment-titre">
 <h2 id="comment-titre">How it works</h2>
+<ul class="mq-etapes"><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M19 14h19M19 24h19M19 34h13"/><circle cx="11" cy="14" r="2"/><circle cx="11" cy="24" r="2"/><circle cx="11" cy="34" r="2"/></svg>You set the quests</li><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 24l5 5 9-10"/></svg>Your child ticks them off</li><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="20" width="32" height="18" rx="3"/><path d="M8 20c0-6 4-10 10-10h12c6 0 10 4 10 10"/><path d="M8 27h32"/><rect x="21" y="24" width="6" height="7" rx="1.5"/></svg>5 days out of 7: the chest</li><li><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7l14 5v11c0 9-6 15-14 18-8-3-14-9-14-18V12z"/><path d="M18 24l4 4 8-9"/></svg>A bonus protects the streak</li></ul>
+<details class="pli"><summary>Step by step, in detail</summary>
 <ol class="liste">
 <li>You create each child’s quests, required or bonus, and the time of their evening reminder.</li>
 <li>The child ticks off their quests on their phone; you can also tick them off for them.</li>
 <li>Each successful day extends their streak. Five successful days out of seven open the week’s chest, and successful weeks in a row raise their level.</li>
 <li>On a bad day, a bonus quest works as a joker and protects the streak.</li>
 </ol>
+</details>
 </section>
 
 <section aria-labelledby="diff-titre">
 <h2 id="diff-titre">What sets it apart</h2>
+<details class="pli"><summary>A forgiving rule · rewards chosen together · children’s ideas · minimal data</summary>
 <ul class="liste">
 <li><strong>A forgiving rule</strong>: the week is won at five days out of seven, not seven. One slip does not wipe everything out.</li>
 <li><strong>Rewards chosen with your children</strong>, real or in the app, not an imposed shop.</li>
@@ -123,15 +141,12 @@ section{display:flex;flex-direction:column;gap:12px}
 <li><strong>Designed in France, available in English</strong>, for children aged 6 to 14.</li>
 <li><strong>Data kept to a minimum</strong>: a first name for the child (their age range if you wish), no ads, no messaging, hosted in the European Union.</li>
 </ul>
-</section>
-
-<section aria-labelledby="ou-titre">
-<h2 id="ou-titre">Where the app stands</h2>
-<p>My Quests has been used since September 2026 by a family with two children, who shaped it version after version. It is now opening to other families. The Android app has been on Google Play since December 2026; on iPhone, it installs right now from Safari.</p>
+</details>
 </section>
 
 <section aria-labelledby="dev-titre">
 <h2 id="dev-titre">Free and under active development</h2>
+<p>My Quests has been used since September 2026 by a family with two children, who shaped it version after version. It is now opening to other families.</p>
 <p>My Quests is free, for every child, with no credit card and no commitment. It is under active development: families who sign up get it first and tell us what worked and what did not.</p>
 <p><a class="btn" href="#liste" data-goatcounter-click="mq-en-prix-vers-liste">Join the list</a></p>
 </section>
